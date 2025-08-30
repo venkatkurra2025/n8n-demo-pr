@@ -17,6 +17,7 @@ def about() -> dict[str, str]:
 
 
 # Route to add a message
+#
 @app.post("/messages/{msg_name}/")
 def add_msg(msg_name: str) -> dict[str, MsgPayload]:
     # Generate an ID for the item based on the highest ID in the messages_list
